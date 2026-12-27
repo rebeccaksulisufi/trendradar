@@ -2,7 +2,7 @@ name: Refresh and publish TrendRadar
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 */2 * * *'
+    - cron: '7,22,37,52 * * * *'
   push:
     branches: [main]
 permissions:
